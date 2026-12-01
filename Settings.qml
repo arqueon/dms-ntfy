@@ -9,6 +9,7 @@ import Quickshell.Io
 import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 import "./JS/ntfy.js" as Ntfy
 
 PluginSettings {
@@ -366,7 +367,7 @@ PluginSettings {
                     color: Theme.surfaceVariantText
                 }
 
-                DankTextField {
+                DTextField {
                     width: parent.width
                     height: 36
                     text: instanceCard.modelData.baseUrl
@@ -382,7 +383,7 @@ PluginSettings {
                     color: Theme.surfaceVariantText
                 }
 
-                DankTextField {
+                DTextField {
                     width: parent.width
                     height: 36
                     text: Ntfy.toArray(instanceCard.modelData.topics).join(",")
@@ -558,7 +559,7 @@ PluginSettings {
                     }
                 }
 
-                DankTextField {
+                DTextField {
                     visible: instanceCard.modelData.authMethod === "basic"
                     width: parent.width
                     height: 36
@@ -589,7 +590,7 @@ PluginSettings {
                         width: parent.width
                         spacing: Theme.spacingS
 
-                        DankTextField {
+                        DTextField {
                             id: secretField
                             width: parent.width - 100 - Theme.spacingS
                             height: 36
